@@ -1,0 +1,33 @@
+{
+  "name": "Sale",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "title": "Producto ID"
+    },
+    "product_name": {
+      "type": "string",
+      "title": "Producto"
+    },
+    "quantity": {
+      "type": "number",
+      "title": "Cantidad"
+    },
+    "unit_price": {
+      "type": "number",
+      "title": "Precio Unitario"
+    },
+    "total": {
+      "type": "number",
+      "title": "Total"
+    }
+  },
+  "required": [
+    "product_id",
+    "product_name",
+    "quantity",
+    "unit_price",
+    "total"
+  ]
+}

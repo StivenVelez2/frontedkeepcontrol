@@ -1,0 +1,58 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Nombre"
+    },
+    "category": {
+      "type": "string",
+      "title": "Categor\u00eda",
+      "enum": [
+        "Blusas",
+        "Vestidos",
+        "Pantalones",
+        "Faldas",
+        "Chaquetas",
+        "Accesorios",
+        "Zapatos",
+        "Ropa Interior",
+        "Otro"
+      ]
+    },
+    "size": {
+      "type": "string",
+      "title": "Talla",
+      "enum": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "\u00danica"
+      ]
+    },
+    "color": {
+      "type": "string",
+      "title": "Color"
+    },
+    "price": {
+      "type": "number",
+      "title": "Precio"
+    },
+    "quantity": {
+      "type": "number",
+      "title": "Cantidad"
+    }
+  },
+  "required": [
+    "name",
+    "category",
+    "size",
+    "color",
+    "price",
+    "quantity"
+  ]
+}
